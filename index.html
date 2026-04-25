@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio ของนักเรียนที่สนใจด้าน IT System, Web Developer และ Data Science">
+    <title>Portfolio | B0attz</title>
+    <link rel="icon" type="image/png" href="https://i.pinimg.com/736x/0b/31/ca/0b31ca0dca86bcfe3a69183c80cc8f44.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <div class="mobile-logo">
+            <span class="logo-text">IT</span><span class="logo-dot">.</span><span class="logo-sub">PORTFOLIO</span>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="nav-overlay" id="navOverlay">
+        <a href="#about" class="overlay-link">01 — ABOUT</a>
+        <a href="#skills" class="overlay-link">02 — SKILLS</a>
+        <a href="#projects" class="overlay-link">03 — PROJECTS</a>
+        <a href="#contact" class="overlay-link">04 — CONTACT</a>
+    </div>
+
+    <!-- Desktop Sidebar -->
+    <nav class="sidebar">
+        <div class="logo">
+            <span class="logo-text">IT</span><span class="logo-dot">.</span><span class="logo-sub">PORTFOLIO</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#about" class="nav-link active"><span class="nav-num">01</span><span
+                        class="nav-link-text">ABOUT</span></a></li>
+            <li><a href="#skills" class="nav-link"><span class="nav-num">02</span><span
+                        class="nav-link-text">SKILLS</span></a></li>
+            <li><a href="#projects" class="nav-link"><span class="nav-num">03</span><span
+                        class="nav-link-text">PROJECTS</span></a></li>
+            <li><a href="#contact" class="nav-link"><span class="nav-num">04</span><span
+                        class="nav-link-text">CONTACT</span></a></li>
+        </ul>
+        <div class="social-links">
+            <a href="#contact" class="social" title="Contact"><img src="/icons/discord.png" width="32px"
+                    height="32px"></a>
+            <a href="https://github.com/b0attz" target="_blank" rel="noopener noreferrer" class="social"
+                title="GitHub"><img src="/icons/github.png" width="32px" height="32px"></a>
+            <a href="mailto:diuebeqbm@gmail.com" class="social" title="Email"><img src="/icons/email.png" width="32px"
+                    height="32px"></a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section id="about" class="hero">
+            <div class="hero-content">
+                <div class="greeting">
+                    <span class="typing-text">> Hello, I'm</span><span class="typing-cursor"></span>
+                </div>
+                <h1 class="hero-name">B0attz</h1>
+                <div class="hero-title">
+                    <span class="title-tag">// Just a Student</span>
+                </div>
+                <p class="hero-desc">
+                    สนใจด้าน IT System, Web Development และ Data Science.<br>
+                    มุ่งมั่นพัฒนาตนเองเพื่อให้ทันกับเทคโนโลยีที่เปลี่ยนแปลงอยู่เสมอ
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">GET IN TOUCH</a>
+                    <a href="#projects" class="btn btn-secondary">VIEW WORKS</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <pre class="code-content"><code><span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">"B0attz"</span>,
+  role: <span class="code-string">"Student"</span>,
+  skills: [<span class="code-string">"HTML"</span>, <span class="code-string">"CSS"</span>, <span class="code-string">"JS"</span>, <span class="code-string">"Python"</span>],
+  status: <span class="code-string">"ready to learn"</span>,
+  <span class="code-function">connect</span>: <span class="code-keyword">function</span>() {
+    <span class="code-keyword">return</span> <span class="code-string">"Let's build something!"</span>;
+  }
+};</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="section-header reveal">
+                <span class="section-num">02</span>
+                <h2>SKILL SETS</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <div class="skill-icon">&lt;/&gt;</div>
+                    <h3>Web Dev</h3>
+                    <div class="skill-list">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="15"></div>
+                    </div>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">#_</div>
+                    <h3>Programming</h3>
+                    <div class="skill-list">
+                        <span>Python</span><span>Lua</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="20"></div>
+                    </div>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">[ ]</div>
+                    <h3>IT Tools</h3>
+                    <div class="skill-list">
+                        <span>Figma</span><span>GitHub</span><span>Blender</span><span>AI Agents</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="30"></div>
+                    </div>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">::</div>
+                    <h3>Database</h3>
+                    <div class="skill-list">
+                        <span>unknown</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="0"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="section-header reveal">
+                <span class="section-num">03</span>
+                <h2>MY PROJECTS</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <div class="project-number">01</div>
+                    <div class="project-content">
+                        <h3>Personal Portfolio</h3>
+                        <p>เว็บไซต์พอร์ตโฟลิโอส่วนตัวแบบ Sci-Fi</p>
+                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                    </div>
+                    <div class="project-link">→</div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-number">02</div>
+                    <div class="project-content">
+                        <h3>unknown</h3>
+                        <p>...</p>
+                        <div class="project-tags"><span>...</span></div>
+                    </div>
+                    <div class="project-link">→</div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-number">03</div>
+                    <div class="project-content">
+                        <h3>unknown</h3>
+                        <p>...</p>
+                        <div class="project-tags"><span>...</span><span>...</span><span>...</span></div>
+                    </div>
+                    <div class="project-link">→</div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-number">04</div>
+                    <div class="project-content">
+                        <h3>unknown</h3>
+                        <p>...</p>
+                        <div class="project-tags"><span>...</span><span>...</span><span>...</span></div>
+                    </div>
+                    <div class="project-link">→</div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="section-header reveal">
+                <span class="section-num">04</span>
+                <h2>GET IN TOUCH</h2>
+            </div>
+            <div class="contact-wrapper reveal">
+                <div class="contact-info">
+                    <p class="contact-intro">"พร้อมรับโอกาสใหม่ๆ และการเรียนรู้สิ่งใหม่เสมอ"</p>
+                    <div class="contact-list">
+                        <a href="mailto:diuebeqbm@gmail.com" class="contact-item">
+                            <span class="contact-icon"><img src="/icons/email.png" width="32px" height="32px"></span>
+                            <span>diuebeqbm@gmail.com</span>
+                        </a>
+                        <a href="https://github.com/b0attz" class="contact-item">
+                            <span class="contact-icon"><img src="/icons/github.png" width="32px" height="32px"></span>
+                            <span>github.com/b0attz</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 <span class="highlight">IT PORTFOLIO</span> // Built with <span class="heart">♥</span> by B0attz
+            </p>
+        </footer>
+    </main>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
